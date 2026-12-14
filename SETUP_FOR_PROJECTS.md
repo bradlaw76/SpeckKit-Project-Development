@@ -673,6 +673,12 @@ An agent can read this index to:
 
 ---
 
+## Efficient closed-loop delivery and Spec Kit closeout — December 14, 2026
+
+Apply the owner-directed [closed-loop remediation standard](https://github.com/bradlaw76/Power-Platform-vs-code-starter-automation-pipeline/pull/37) in authorized development. Use the existing task store and work identity. Queue dependent work, discovered defects, bounded remediation and outstanding acceptance during implementation; do not require a separate H allocation or owner prompt for routine in-scope fixes. Diagnose, preserve recoverable before-state, correct minimally, verify changed behavior and affected dependencies, and continue independent work. Record repeated blocker signatures and verified remedies in existing project runbooks/issues; promote reusable patterns to the framework. Do not retry unchanged deterministic failures or uncertain writes, bypass safeguards, or infer deployment authority.
+
+At the existing completion checkpoint reconcile accepted requirements, delivered functionality and valid evidence. A second pass is conditional: execute only missing/invalidated acceptance or confirmed defect/risk-affected checks. Reuse valid results; no blanket testing unless actual impact or mandatory policy requires it. Reconcile only stale or missing sections of the existing Spec Kit `spec.md`, `plan.md`, `tasks.md`, applicable build/evidence and handoff records. Keep task completion tied to evidence, preserve history and human-authored text, and record changes and remaining blockers. If documents and evidence are current, no extra tests or writes are needed. Prefer end-of-work-package reconciliation, not documentation churn after every edit. Do not regenerate specifications, replan, create a parallel backlog, or bootstrap a wizard solely to satisfy documentation. Existing managed synchronization remains opt-in; otherwise use the established authorized project workflow. Separate source, test, deployment, runtime verification and acceptance. Preserve fictional-scenario scope, truthful live/prepared distinctions, production and security gates, and operational UI hygiene. This is a development practice, not a new runtime, permission or release.
+
 ## Quick Links
 
 | Resource | URL |
