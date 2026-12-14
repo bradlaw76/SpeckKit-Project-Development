@@ -25,6 +25,10 @@
     "purpose": "Unified setup guide — tells the agent how to connect, what files to create, and which consumption method to use"
   },
 
+  // Explicitly approved fictional presales scenarios: scenario-owner direction
+  // suffices for preparing fictional records within authorized nonproduction
+  // scope. This does not waive actual security, environment permissions,
+  // business safeguards or native acceptance. See SETUP_FOR_PROJECTS.md.
   "defaults": {
     // --------------------------------------------------------
     // Code Standards: AUTO-APPLY
