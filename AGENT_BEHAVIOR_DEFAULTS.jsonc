@@ -29,6 +29,11 @@
   // suffices for preparing fictional records within authorized nonproduction
   // scope. This does not waive actual security, environment permissions,
   // business safeguards or native acceptance. See SETUP_FOR_PROJECTS.md.
+  // Closed-loop delivery: queue defects and outstanding acceptance in the
+  // existing work item. Second-pass checks are conditional on missing evidence,
+  // changed/affected behavior or mandatory risk gates. Reconcile stale existing
+  // spec/plan/tasks/build/handoff at closeout; no extra writes or tests if current.
+  // See SETUP_FOR_PROJECTS.md. This guidance grants no additional authority.
   "defaults": {
     // --------------------------------------------------------
     // Code Standards: AUTO-APPLY
